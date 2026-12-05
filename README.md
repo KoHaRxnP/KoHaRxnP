@@ -9,6 +9,11 @@ I'm **KoHaRxnP** (He/Him). I'm a **Fullstack Developer** passionate about buildi
 
 ### Pron.: kohaɾɯpʲii
 
+## What I'm studying right now is:
+- Quantum Computing
+- [GeaStack](https://geastack.com)
+- ECS
+- Theorem-Proving Systems
 ---
 
 ## My Skills
