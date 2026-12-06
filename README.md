@@ -5,7 +5,7 @@
 ![header](https://capsule-render.vercel.app/api?type=wave&color=auto&height=200&section=header&text=KoHaRxnP&fontSize=90&animation=fadeIn&fontAlignY=38)
 
 ## About Me
-I'm **KoHaRxnP** (He/Him). I'm a **Fullstack Developer** passionate about building robust and scalable applications.
+I'm **KoHaRxnP** (He/Him).
 
 ### Pron.: kohaɾɯpʲii
 
@@ -14,30 +14,6 @@ I'm **KoHaRxnP** (He/Him). I'm a **Fullstack Developer** passionate about buildi
 - [GeaStack](https://geastack.com)
 - ECS
 - Theorem-Proving Systems
----
-
-## My Skills
-
-<div align="center">
-  <h3>Languages</h3>
-  <img src="https://skillicons.dev/icons?i=ts,js,html,css,c,cs,cpp,elixir,go,java,kotlin,py,rust,wasm,md,postgres,regex,svg,swift&perline=6" />
-</div>
-
-<div align="center">
-  <h3>Frameworks</h3>
-  <img src="https://skillicons.dev/icons?i=jquery,react,nextjs,nodejs,bootstrap,styledcomponents,tauri,bevy,electron,jest,opencv,solidjs,svelte,vue&perline=6" />
-</div>
-
-<div align="center">
-  <h3>Applications</h3>
-  <img src="https://skillicons.dev/icons?i=arch,linux,ubuntu,gmail,vscode,figma,obsidian,powershell,bash,windows,blender,discord,idea,twitter&perline=6" />
-</div>
-
-<div align="center">
-  <h3>Infrastructure & Tools</h3>
-  <img src="https://skillicons.dev/icons?i=cloudflare,supabase,sqlite,docker,git,github,gradle,githubactions,vite,tailwind,maven,npm,workers,aws,bots,discordjs,pnpm,vercel,visualstudio&perline=6" />
-</div>
-
 ---
 
 ## GitHub Stats
