@@ -14,6 +14,7 @@ I'm **KoHaRxnP** (He/Him).
 - [GeaStack](https://geastack.com)
 - ECS
 - Theorem-Proving Systems
+- Programming Language such as Elixir, C#, and more.
 ---
 
 ## GitHub Stats
