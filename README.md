@@ -15,6 +15,11 @@ I'm **KoHaRxnP** (He/Him).
 - ECS
 - Theorem-Proving Systems
 - Programming Language such as Elixir, C#, and more.
+- Composition
+- Playing the Piano
+- Videography
+- Natural Language such as Korean, Chinese, English, and so on.
+
 ---
 
 ## GitHub Stats
