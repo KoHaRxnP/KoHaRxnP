@@ -31,7 +31,7 @@ I'm **KoHaRxnP** (He/Him).
 
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=KoHaRxnP&layout=compact&theme=radical&include_all_commits=true&include_orgs=true&show_icons=true&count_private=true&langs_count=20" alt="Top Langs" height="165" />
 
-<img src="https://github-stats.vercel.app/api/stats/KoHaRxnP?theme=radical" alt="Developer Score">
+<img src="https://github-stats-modified-by-koharxnp.vercel.app/api/stats/KoHaRxnP?theme=radical" alt="Developer Score">
 </p>
 
 ![This Profile Last Commit](https://img.shields.io/github/last-commit/KoHaRxnP/KoHaRxnP?style=flat-square&label=Last%20User%20Activity)
